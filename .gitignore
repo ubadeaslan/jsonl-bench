@@ -1,0 +1,11 @@
+# generated corpus (regenerated deterministically by gen_corpus.py)
+corpus/
+
+# external tool binaries (e.g. zpaq.exe) — provided locally by the user
+tools/
+
+# python cache
+__pycache__/
+
+# compressed outputs
+*.vsk
